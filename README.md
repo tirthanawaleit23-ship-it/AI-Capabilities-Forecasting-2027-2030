@@ -20,3 +20,8 @@ Research Objectives
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy, Scikit-learn, Google Colab and VS Code.
 
+ Project Preview
+
+ Organizational Share of AI Model Releases (2023–2026)
+
+![Organizational Share](visualizations/organizational_shares.webp)
